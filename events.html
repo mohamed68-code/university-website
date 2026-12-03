@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CIS Faculty student platform - Events">
+  <meta name="author" content="Mohamed Esam">
+  <title data-ar="الفعاليات | منصة طلاب كلية الحاسبات">Events | CIS Student Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap">
+  <script>(function(){var t=localStorage.getItem("theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("lang")||"en";document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr"})();</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/events.css">
+</head>
+<body id="page-events">
+  <div class="progress" id="progress"></div>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="CIS platform logo" width="36" height="36"><span>CIS <b>Platform</b></span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html" data-ar="الرئيسية">Home</a></li><li><a href="achievements.html" data-ar="الإنجازات">Achievements</a></li><li><a href="projects.html" data-ar="المشاريع">Projects</a></li><li><a href="hall-of-fame.html" data-ar="لوحة الشرف">Hall of Fame</a></li><li><a href="events.html" class="active" aria-current="page" data-ar="الفعاليات">Events</a></li><li><a href="about.html" data-ar="من نحن">About Us</a></li><li><a href="https://www.su.edu.eg" target="_blank" rel="noopener" data-ar="موقع الجامعة ↗">University Site &#8599;</a></li></ul>
+      <div class="tools">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">AR</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark / light theme">&#9790;</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-title"><div class="blob b1"></div><div class="blob b2"></div><h1 data-ar="الفعاليات">Events</h1><p data-ar="المسابقات والهاكاثونات">Competitions and hackathons</p></section>
+    <section class="container reveal">
+      <h2 data-ar="القادمة">Upcoming</h2>
+      <div class="grid">
+        <article class="card"><img src="images/e1.svg" alt="Hackathon banner"><h3 data-ar="هاكاثون الجامعة">Campus Hackathon</h3><p data-ar="24 ساعة. ابنِ أي شيء. جوائز لأفضل 3 فرق.">24 hours. Build anything. Prizes for top 3 teams.</p><span class="tag" data-ar="هاكاثون">Hackathon</span><span class="tag" data-ar="فرق من 4">Teams of 4</span></article>
+        <article class="card"><img src="images/e2.svg" alt="Code Cup banner"><h3 data-ar="كأس الكود">Code Cup</h3><p data-ar="مسابقة فردية لحل المشكلات.">Individual problem-solving contest.</p><span class="tag" data-ar="مسابقة">Competition</span><span class="tag" data-ar="فردي">Solo</span></article>
+      </div>
+    </section>
+    <section class="container form-wrap reveal">
+      <h2 data-ar="سجّل الآن">Register now</h2>
+      <form id="regForm" action="#" method="post" novalidate>
+        <label for="fullname" data-ar="الاسم الكامل">Full name</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Your full name" data-ar-ph="اسمك الكامل" required>
+        <small class="err" id="errName"></small>
+
+        <label for="email" data-ar="البريد الإلكتروني">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <small class="err" id="errEmail"></small>
+
+        <label for="password" data-ar="كلمة المرور (6 أحرف على الأقل)">Password (min 6 characters)</label>
+        <input type="password" id="password" name="password" required minlength="6">
+        <small class="err" id="errPass"></small>
+
+        <fieldset>
+          <legend data-ar="الفرقة الدراسية">Year of study</legend>
+          <label class="inline"><input type="radio" name="year" value="1" checked> <span data-ar="الأولى">1st</span></label>
+          <label class="inline"><input type="radio" name="year" value="2"> <span data-ar="الثانية">2nd</span></label>
+          <label class="inline"><input type="radio" name="year" value="3"> <span data-ar="الثالثة">3rd</span></label>
+          <label class="inline"><input type="radio" name="year" value="4"> <span data-ar="الرابعة">4th</span></label>
+        </fieldset>
+
+        <label for="event" data-ar="اختر الفعالية">Choose event</label>
+        <select id="event" name="event" required>
+          <option value="" data-ar="-- اختر --">-- select --</option>
+          <option value="Campus Hackathon" data-ar="هاكاثون الجامعة">Campus Hackathon</option>
+          <option value="Code Cup" data-ar="كأس الكود">Code Cup</option>
+        </select>
+        <small class="err" id="errEvent"></small>
+
+        <fieldset>
+          <legend data-ar="الاهتمامات">Interests</legend>
+          <label class="inline"><input type="checkbox" name="int" value="web"> <span data-ar="ويب">Web</span></label>
+          <label class="inline"><input type="checkbox" name="int" value="ai"> <span data-ar="ذكاء اصطناعي">AI</span></label>
+          <label class="inline"><input type="checkbox" name="int" value="security"> <span data-ar="أمن">Security</span></label>
+        </fieldset>
+
+        <label for="msg" data-ar="لماذا تريد الانضمام؟">Why do you want to join?</label>
+        <textarea id="msg" name="msg" rows="4" placeholder="Tell us a bit..." data-ar-ph="أخبرنا قليلاً..."></textarea>
+
+        <label class="inline"><input type="checkbox" id="agree" required> <span data-ar="أوافق على قواعد المسابقة">I agree to the competition rules</span></label>
+        <small class="err" id="errAgree"></small>
+
+        <div class="btns"><button class="btn" type="submit" data-ar="إرسال">Submit</button>
+        <button class="btn reset" type="reset" data-ar="مسح">Reset</button></div>
+      </form>
+      <div id="result" class="card" hidden></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p data-ar="© 2026 كلية الحاسبات والمعلومات، جامعة سيناء - فرع العريش.">&copy; 2026 Faculty of Computers &amp; Information, Sinai University - Arish Branch.</p>
+    <p class="small" data-ar="مشروع من تنفيذ الطالب &lt;strong&gt;محمد عصام&lt;/strong&gt; لمقرر تكنولوجيا الويب. البيانات تجريبية للعرض فقط.">A student-built project by <strong>Mohamed Esam</strong> for the Web Technology course. Sample data is for demonstration.</p>
+    <button id="toTop" class="btn small-btn" type="button" data-ar="للأعلى ↑">Back to top &uarr;</button>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

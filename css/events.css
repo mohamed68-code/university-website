@@ -1,0 +1,20 @@
+/* events.css : cards + form */
+.card img{border-radius:12px;margin-bottom:10px}
+.card h3{color:var(--head)}
+.form-wrap{max-width:720px}
+form{background:var(--card);border:1px solid var(--border);padding:28px;border-radius:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px}
+label{font-weight:600;margin-top:8px}
+label.inline{display:inline-block;font-weight:400;margin-inline-end:16px}
+input[type=text],input[type=email],input[type=password],select,textarea{padding:11px 14px;border:2px solid var(--border);background:var(--bg);color:var(--text);border-radius:12px;font:inherit;transition:.25s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(79,70,229,.2)}
+input[type=radio],input[type=checkbox]{accent-color:var(--primary);width:16px;height:16px;vertical-align:middle}
+input.bad,select.bad{border-color:#e11d48;background:rgba(225,29,72,.08);animation:shake .4s}
+input.good,select.good{border-color:#16a34a}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+fieldset{border:2px solid var(--border);border-radius:12px;padding:10px 14px;margin-top:8px}
+legend{padding:0 6px;font-weight:600}
+.err{color:#e11d48;min-height:1.1em}
+.btns{display:flex;gap:10px;margin-top:14px}
+.reset,.reset:link{background:var(--bg2);color:var(--text);box-shadow:none;border:1px solid var(--border)}
+.reset:hover{color:var(--text)}
+#result{margin-top:20px;border-inline-start:6px solid #16a34a;animation:rise .5s ease}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CIS Faculty student platform - Achievements">
+  <meta name="author" content="Mohamed Esam">
+  <title data-ar="الإنجازات | منصة طلاب كلية الحاسبات">Achievements | CIS Student Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap">
+  <script>(function(){var t=localStorage.getItem("theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("lang")||"en";document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr"})();</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/achievements.css">
+</head>
+<body id="page-achievements">
+  <div class="progress" id="progress"></div>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="CIS platform logo" width="36" height="36"><span>CIS <b>Platform</b></span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html" data-ar="الرئيسية">Home</a></li><li><a href="achievements.html" class="active" aria-current="page" data-ar="الإنجازات">Achievements</a></li><li><a href="projects.html" data-ar="المشاريع">Projects</a></li><li><a href="hall-of-fame.html" data-ar="لوحة الشرف">Hall of Fame</a></li><li><a href="events.html" data-ar="الفعاليات">Events</a></li><li><a href="about.html" data-ar="من نحن">About Us</a></li><li><a href="https://www.su.edu.eg" target="_blank" rel="noopener" data-ar="موقع الجامعة ↗">University Site &#8599;</a></li></ul>
+      <div class="tools">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">AR</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark / light theme">&#9790;</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-title"><div class="blob b1"></div><div class="blob b2"></div><h1 data-ar="الإنجازات">Achievements</h1><p data-ar="كل ما أنجزته كليتنا">Everything our faculty has accomplished</p></section>
+    <section class="container reveal">
+      <h2 data-ar="تصفية حسب السنة">Filter by year</h2>
+      <p class="filters">
+        <button class="btn small-btn filter on" data-year="all" type="button" data-ar="الكل">All</button>
+        <button class="btn small-btn filter" data-year="2026" type="button">2026</button>
+        <button class="btn small-btn filter" data-year="2025" type="button">2025</button>
+        <button class="btn small-btn filter" data-year="2024" type="button">2024</button>
+      </p>
+      <div class="table-wrap">
+      <table id="achTable">
+        <caption data-ar="إنجازات الكلية 2024 - 2026">Faculty achievements 2024 - 2026</caption>
+        <thead>
+          <tr><th rowspan="2" data-ar="السنة">Year</th><th colspan="3" data-ar="التفاصيل">Details</th></tr>
+          <tr><th data-ar="الإنجاز">Achievement</th><th data-ar="التصنيف">Category</th><th data-ar="المستوى">Level</th></tr>
+        </thead>
+        <tbody>
+          <tr data-year="2026"><td rowspan="2">2026</td><td data-ar="المركز الأول، مسابقة البرمجة الوطنية">1st place, National Programming Contest</td><td data-ar="مسابقة">Competition</td><td data-ar="وطني">National</td></tr>
+          <tr data-year="2026"><td data-ar="تجديد الاعتماد الأكاديمي">Academic accreditation renewed</td><td data-ar="جودة">Quality</td><td data-ar="الجامعة">University</td></tr>
+          <tr data-year="2025"><td rowspan="3">2025</td><td data-ar="أفضل مشروع تخرج في الذكاء الاصطناعي">Best AI Graduation Project</td><td data-ar="بحث">Research</td><td data-ar="إقليمي">Regional</td></tr>
+          <tr data-year="2025"><td data-ar="إطلاق معمل المصادر المفتوحة">Open-source lab launched</td><td data-ar="مجتمع">Community</td><td data-ar="الكلية">Faculty</td></tr>
+          <tr data-year="2025"><td data-ar="معسكر الأمن السيبراني (120 مشارك)">Cyber security camp (120 attendees)</td><td data-ar="فعالية">Event</td><td data-ar="إقليمي">Regional</td></tr>
+          <tr data-year="2024"><td rowspan="2">2024</td><td data-ar="ضمن أفضل 10 في الهاكاثون العربي">Top 10, Arab Hackathon</td><td data-ar="مسابقة">Competition</td><td data-ar="دولي">International</td></tr>
+          <tr data-year="2024"><td data-ar="افتتاح مركز بيانات جديد">New data center opened</td><td data-ar="بنية تحتية">Infrastructure</td><td data-ar="الكلية">Faculty</td></tr>
+          </tbody>
+        <tfoot><tr><td colspan="4"><span data-ar="عدد الإنجازات المعروضة:">Total shown:</span> <span id="rowCount">7</span></td></tr></tfoot>
+      </table>
+      </div>
+    </section>
+    <section class="container reveal">
+      <h2 data-ar="المحطات الرئيسية (قائمة مرتبة)">Milestones (ordered list)</h2>
+      <ol class="timeline">
+        <li data-ar="تأسيس الكلية بثلاثة أقسام.">Faculty founded with 3 departments.</li>
+        <li data-ar="تخرج الدفعة الأولى.">First graduation batch.</li>
+        <li><span data-ar="افتتاح معمل البرمجيات الطلابي:">Student software lab opened:</span>
+          <ol type="a"><li data-ar="معمل الشبكات">Network lab</li><li data-ar="معمل الذكاء الاصطناعي">AI lab</li></ol>
+        </li>
+        <li data-ar="جائزة وطنية في البرمجة.">National award in programming.</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p data-ar="© 2026 كلية الحاسبات والمعلومات، جامعة سيناء - فرع العريش.">&copy; 2026 Faculty of Computers &amp; Information, Sinai University - Arish Branch.</p>
+    <p class="small" data-ar="مشروع من تنفيذ الطالب &lt;strong&gt;محمد عصام&lt;/strong&gt; لمقرر تكنولوجيا الويب. البيانات تجريبية للعرض فقط.">A student-built project by <strong>Mohamed Esam</strong> for the Web Technology course. Sample data is for demonstration.</p>
+    <button id="toTop" class="btn small-btn" type="button" data-ar="للأعلى ↑">Back to top &uarr;</button>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/achievements.js"></script>
+</body>
+</html>

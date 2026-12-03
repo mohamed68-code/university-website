@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CIS Faculty student platform - Projects">
+  <meta name="author" content="Mohamed Esam">
+  <title data-ar="المشاريع | منصة طلاب كلية الحاسبات">Projects | CIS Student Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap">
+  <script>(function(){var t=localStorage.getItem("theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("lang")||"en";document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr"})();</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/projects.css">
+</head>
+<body id="page-projects">
+  <div class="progress" id="progress"></div>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="CIS platform logo" width="36" height="36"><span>CIS <b>Platform</b></span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html" data-ar="الرئيسية">Home</a></li><li><a href="achievements.html" data-ar="الإنجازات">Achievements</a></li><li><a href="projects.html" class="active" aria-current="page" data-ar="المشاريع">Projects</a></li><li><a href="hall-of-fame.html" data-ar="لوحة الشرف">Hall of Fame</a></li><li><a href="events.html" data-ar="الفعاليات">Events</a></li><li><a href="about.html" data-ar="من نحن">About Us</a></li><li><a href="https://www.su.edu.eg" target="_blank" rel="noopener" data-ar="موقع الجامعة ↗">University Site &#8599;</a></li></ul>
+      <div class="tools">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">AR</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark / light theme">&#9790;</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-title"><div class="blob b1"></div><div class="blob b2"></div><h1 data-ar="المشاريع">Projects</h1><p data-ar="مشاريع الطلاب والتخرج">Student and graduation projects</p></section>
+    <section class="container reveal">
+      <h2 data-ar="تصفح">Browse</h2>
+      <p class="filters">
+        <input type="search" id="search" placeholder="Search a project..." data-ar-ph="ابحث عن مشروع..." aria-label="Search projects">
+        <select id="kindSel" aria-label="Project kind"><option value="all" data-ar="كل الأنواع">All kinds</option><option value="graduation" data-ar="تخرج">Graduation</option><option value="student" data-ar="طلابي">Student</option></select>
+      </p>
+      <div class="grid" id="projectGrid">
+        <article class="card project" data-type="ai" data-kind="graduation">
+          <img src="images/p1.svg" alt="Screenshot of Smart Attendance project">
+          <h3 data-ar="الحضور الذكي">Smart Attendance</h3>
+          <p data-ar="تسجيل حضور المحاضرات بـQR والوجه.">QR + face check-in for lectures.</p>
+          <span class="tag" data-ar="ذكاء اصطناعي">AI</span><span class="tag" data-ar="تخرج">Graduation</span>
+        </article>
+        <article class="card project" data-type="mobile" data-kind="student">
+          <img src="images/p2.svg" alt="Screenshot of Campus Navigator project">
+          <h3 data-ar="مرشد الحرم الجامعي">Campus Navigator</h3>
+          <p data-ar="خريطة داخلية لكل القاعات والمعامل.">Indoor map of all halls and labs.</p>
+          <span class="tag" data-ar="موبايل">Mobile</span><span class="tag" data-ar="طلابي">Student</span>
+        </article>
+        <article class="card project" data-type="web" data-kind="student">
+          <img src="images/p3.svg" alt="Screenshot of Study Buddy project">
+          <h3 data-ar="رفيق المذاكرة">Study Buddy</h3>
+          <p data-ar="مخطط مذاكرة جماعي مع دردشة.">Group study planner with chat.</p>
+          <span class="tag" data-ar="ويب">Web</span><span class="tag" data-ar="طلابي">Student</span>
+        </article>
+        <article class="card project" data-type="web" data-kind="student">
+          <img src="images/p4.svg" alt="Screenshot of Student Store project">
+          <h3 data-ar="متجر الطلاب">Student Store</h3>
+          <p data-ar="واجهة متجر لمنتجات الحرم الجامعي.">Front-end store for campus merch.</p>
+          <span class="tag" data-ar="ويب">Web</span><span class="tag" data-ar="طلابي">Student</span>
+        </article>
+        <article class="card project" data-type="mobile" data-kind="graduation">
+          <img src="images/p5.svg" alt="Screenshot of Health Tracker project">
+          <h3 data-ar="متتبع الصحة">Health Tracker</h3>
+          <p data-ar="متتبع للعادات والتمارين اليومية.">Daily habit and workout tracker.</p>
+          <span class="tag" data-ar="موبايل">Mobile</span><span class="tag" data-ar="تخرج">Graduation</span>
+        </article>
+      </div>
+      <p id="noResult" hidden data-ar="لا يوجد مشروع مطابق لبحثك.">No project matches your search.</p>
+    </section>
+    <section class="container reveal">
+      <h2 data-ar="التقنيات التي نستخدمها (نقاط مخصصة)">Tech we use (custom bullets)</h2>
+      <ul class="fancy">
+        <li><span data-ar="الواجهات الأمامية">Front-end</span>
+          <ul><li>HTML5 &amp; CSS3</li><li>JavaScript (ES6)</li><li>React</li></ul>
+        </li>
+        <li><span data-ar="موبايل:">Mobile:</span> Flutter, Kotlin</li>
+        <li><span data-ar="ذكاء اصطناعي:">AI:</span> Python, TensorFlow</li>
+      </ul>
+      <h2 data-ar="كيف تقدم مشروعاً (قائمة مرتبة)">How to submit a project (ordered list)</h2>
+      <ol><li data-ar="اكتب فكرة في صفحة واحدة.">Write a one-page idea.</li><li data-ar="احصل على موافقة المشرف.">Get supervisor approval.</li><li data-ar="ابنِ المشروع واختبره.">Build and test.</li><li data-ar="قدّمه أمام اللجنة.">Present to the committee.</li></ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p data-ar="© 2026 كلية الحاسبات والمعلومات، جامعة سيناء - فرع العريش.">&copy; 2026 Faculty of Computers &amp; Information, Sinai University - Arish Branch.</p>
+    <p class="small" data-ar="مشروع من تنفيذ الطالب &lt;strong&gt;محمد عصام&lt;/strong&gt; لمقرر تكنولوجيا الويب. البيانات تجريبية للعرض فقط.">A student-built project by <strong>Mohamed Esam</strong> for the Web Technology course. Sample data is for demonstration.</p>
+    <button id="toTop" class="btn small-btn" type="button" data-ar="للأعلى ↑">Back to top &uarr;</button>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

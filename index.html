@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CIS Faculty student platform - Home">
+  <meta name="author" content="Mohamed Esam">
+  <title data-ar="الرئيسية | منصة طلاب كلية الحاسبات">Home | CIS Student Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap">
+  <script>(function(){var t=localStorage.getItem("theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("lang")||"en";document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr"})();</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body id="page-index">
+  <div class="progress" id="progress"></div>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="CIS platform logo" width="36" height="36"><span>CIS <b>Platform</b></span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html" class="active" aria-current="page" data-ar="الرئيسية">Home</a></li><li><a href="achievements.html" data-ar="الإنجازات">Achievements</a></li><li><a href="projects.html" data-ar="المشاريع">Projects</a></li><li><a href="hall-of-fame.html" data-ar="لوحة الشرف">Hall of Fame</a></li><li><a href="events.html" data-ar="الفعاليات">Events</a></li><li><a href="about.html" data-ar="من نحن">About Us</a></li><li><a href="https://www.su.edu.eg" target="_blank" rel="noopener" data-ar="موقع الجامعة ↗">University Site &#8599;</a></li></ul>
+      <div class="tools">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">AR</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark / light theme">&#9790;</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+      <div class="hero-text">
+        <span class="badge" data-ar="كلية الحاسبات والمعلومات">Faculty of Computers &amp; Information</span>
+        <h1 data-ar="هنا يبني الطلاب &lt;em&gt;المستقبل&lt;/em&gt;">Where Students Build the <em>Future</em></h1>
+        <p data-ar="مكان واحد لإنجازاتنا ومشاريع التخرج وأفضل الطلاب والفعاليات في جامعة سيناء بالعريش.">One place for our achievements, graduation projects, top students and events at Sinai University, Arish.</p>
+        <a class="btn" href="projects.html" data-ar="استكشف المشاريع">Explore Projects</a>
+        <a class="btn ghost" href="events.html" data-ar="الفعاليات القادمة">Upcoming Events</a>
+        <p class="hello"><button id="greetBtn" class="btn small-btn" type="button" data-ar="قل مرحباً">Say hello</button> <span id="greeting"></span></p>
+      </div>
+      <img class="hero-img" src="images/hero.svg" alt="Illustration of student campus life">
+    </section>
+    <section class="container reveal">
+      <h2 id="stats-title" data-ar="إنجازاتنا بالأرقام">Our Achievements in Numbers</h2>
+      <div class="grid stats">
+        <div class="card stat"><span class="num" data-target="1200">0</span><p data-ar="طالب">Students</p></div>
+        <div class="card stat"><span class="num" data-target="85">0</span><p data-ar="مشروع تخرج">Graduation Projects</p></div>
+        <div class="card stat"><span class="num" data-target="40">0</span><p data-ar="جائزة">Awards Won</p></div>
+        <div class="card stat"><span class="num" data-target="25">0</span><p data-ar="فعالية سنوياً">Events per Year</p></div>
+      </div>
+    </section>
+    <section class="container intro reveal">
+      <article>
+        <h2 data-ar="أهلاً بك">Welcome</h2>
+        <p data-ar="تعرض هذه المنصة ما تفخر به كليتنا. صنعها &lt;strong&gt;طالب&lt;/strong&gt; من أجل الطلاب، وهي &lt;em&gt;تنمو دائماً&lt;/em&gt;.">This platform shows what our faculty is proud of. It is made by a <strong>student</strong>, for students, and it is <em>always growing</em>.</p>
+        <p data-ar="استخدم &lt;mark&gt;شريط التنقل&lt;/mark&gt; للانتقال بين الصفحات. يمكن جعل النص &lt;u&gt;تحته خط&lt;/u&gt; أو &lt;del&gt;محذوفاً&lt;/del&gt;، مثل H&lt;sub&gt;2&lt;/sub&gt;O أو x&lt;sup&gt;2&lt;/sup&gt;.">Use the <mark>navigation bar</mark> to move between pages. Text can be <u>underlined</u>, <del>deleted</del>, H<sub>2</sub>O or x<sup>2</sup>.</p>
+        <blockquote data-ar="«الكود مثل النكتة. إذا احتجت لشرحه فهو سيئ.»">"Code is like humor. When you have to explain it, it is bad."</blockquote>
+      </article>
+      <aside class="card">
+        <h3 data-ar="مستويات العناوين (h1 إلى h6)">Heading levels (h1 to h6)</h3>
+        <h4 data-ar="المستوى الرابع">Level four</h4><h5 data-ar="المستوى الخامس">Level five</h5><h6 data-ar="المستوى السادس">Level six</h6>
+        <p data-ar="استمع إلى نغمة الترحيب:">Listen to our welcome chime:</p>
+        <audio controls src="audio/welcome.wav">Your browser does not support audio.</audio>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p data-ar="© 2026 كلية الحاسبات والمعلومات، جامعة سيناء - فرع العريش.">&copy; 2026 Faculty of Computers &amp; Information, Sinai University - Arish Branch.</p>
+    <p class="small" data-ar="مشروع من تنفيذ الطالب &lt;strong&gt;محمد عصام&lt;/strong&gt; لمقرر تكنولوجيا الويب. البيانات تجريبية للعرض فقط.">A student-built project by <strong>Mohamed Esam</strong> for the Web Technology course. Sample data is for demonstration.</p>
+    <button id="toTop" class="btn small-btn" type="button" data-ar="للأعلى ↑">Back to top &uarr;</button>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

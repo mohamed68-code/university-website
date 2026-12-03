@@ -1,0 +1,16 @@
+/* achievements.css : tables */
+table{background:var(--card);box-shadow:var(--shadow);margin-top:16px}
+caption{caption-side:top;font-weight:700;color:var(--head);padding:8px;text-align:start}
+th,td{border:1px solid var(--border);padding:12px 14px;text-align:start}
+thead th{background:linear-gradient(120deg,var(--primary),var(--primary2));color:#fff;text-align:center;border-color:transparent}
+tbody tr{transition:background .2s,transform .2s}
+tbody tr:nth-child(even){background:var(--bg2)}     /* zebra rows */
+tbody tr:hover{background:var(--tag);transform:scale(1.01)}  /* hover */
+tfoot td{background:var(--bg2);font-weight:700}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{background:var(--card);color:var(--text);border:1px solid var(--border);box-shadow:none}
+.filter:hover{color:#fff}
+.btn.filter.on{background:linear-gradient(120deg,var(--primary),var(--primary2));color:#fff}
+.timeline{padding-inline-start:28px}
+.timeline li{margin:10px 0}
+.timeline ol{margin-inline-start:24px}

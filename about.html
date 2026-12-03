@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CIS Faculty student platform - About Us">
+  <meta name="author" content="Mohamed Esam">
+  <title data-ar="من نحن | منصة طلاب كلية الحاسبات">About Us | CIS Student Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;800&display=swap">
+  <script>(function(){var t=localStorage.getItem("theme");if(!t){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t);var l=localStorage.getItem("lang")||"en";document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr"})();</script>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body id="page-about">
+  <div class="progress" id="progress"></div>
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="CIS platform logo" width="36" height="36"><span>CIS <b>Platform</b></span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html" data-ar="الرئيسية">Home</a></li><li><a href="achievements.html" data-ar="الإنجازات">Achievements</a></li><li><a href="projects.html" data-ar="المشاريع">Projects</a></li><li><a href="hall-of-fame.html" data-ar="لوحة الشرف">Hall of Fame</a></li><li><a href="events.html" data-ar="الفعاليات">Events</a></li><li><a href="about.html" class="active" aria-current="page" data-ar="من نحن">About Us</a></li><li><a href="https://www.su.edu.eg" target="_blank" rel="noopener" data-ar="موقع الجامعة ↗">University Site &#8599;</a></li></ul>
+      <div class="tools">
+        <button class="icon-btn" id="langBtn" type="button" aria-label="Switch language">AR</button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark / light theme">&#9790;</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="page-title"><div class="blob b1"></div><div class="blob b2"></div><h1 data-ar="من نحن">About Us</h1><p data-ar="عن الكلية والمنصة">About the faculty and this platform</p></section>
+    <section class="container about reveal">
+      <article>
+        <h2 data-ar="عن الكلية">The Faculty</h2>
+        <p data-ar="تُعدّ كلية الحاسبات والمعلومات في &lt;strong&gt;جامعة سيناء، فرع العريش&lt;/strong&gt; طلابها لوظائف في البرمجيات والبيانات والشبكات.">The Faculty of Computers &amp; Information at <strong>Sinai University, Arish Branch</strong> prepares students for careers in software, data and networks.</p>
+        <h3 data-ar="أقسامنا">Our departments</h3>
+        <ul><li data-ar="علوم الحاسب">Computer Science</li><li data-ar="نظم المعلومات">Information Systems</li><li data-ar="تكنولوجيا المعلومات">Information Technology</li></ul>
+        <h2 data-ar="عن هذه المنصة">About this platform</h2>
+        <p data-ar="يجمع هذا الموقع إنجازات الكلية ومشاريعها وأفضل طلابها وفعالياتها في مكان واحد. بُني كمشروع لمقرر تكنولوجيا الويب باستخدام &lt;abbr title=&#x27;HyperText Markup Language&#x27;&gt;HTML&lt;/abbr&gt; وCSS وJavaScript فقط.">This website collects the faculty's achievements, projects, top students and events in one place. It was built as a Web Technology course project using only <abbr title="HyperText Markup Language">HTML</abbr>, CSS and JavaScript.</p>
+        <div class="card" id="faq">
+          <h3><span data-ar="حقائق سريعة">Quick facts</span> <button id="toggleFacts" class="btn small-btn" type="button" data-ar="إظهار">Show</button></h3>
+          <ul id="facts" hidden><li data-ar="مبني بـHTML وCSS وJS فقط">Built with plain HTML, CSS and JS</li><li data-ar="6 صفحات، لكل صفحة CSS وJS خاصان بها">6 pages, each with its own CSS and JS</li><li data-ar="متجاوب مع الموبايل">Responsive on mobile</li><li data-ar="يدعم العربية والإنجليزية والوضع الداكن">Arabic / English and dark mode</li></ul>
+        </div>
+      </article>
+      <aside>
+        <img src="images/about.svg" alt="Faculty illustration">
+        <h3 data-ar="اعثر علينا في العريش">Find us in Arish</h3>
+        <iframe title="Map of Arish" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=33.7%2C31.1%2C33.9%2C31.2&amp;layer=mapnik" width="100%" height="260"></iframe>
+        <p><span data-ar="الموقع الرسمي:">Official site:</span> <a href="https://www.su.edu.eg" target="_blank" rel="noopener">su.edu.eg</a><br><span data-ar="العودة إلى">Back to</span> <a href="index.html" data-ar="الرئيسية">Home</a></p>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p data-ar="© 2026 كلية الحاسبات والمعلومات، جامعة سيناء - فرع العريش.">&copy; 2026 Faculty of Computers &amp; Information, Sinai University - Arish Branch.</p>
+    <p class="small" data-ar="مشروع من تنفيذ الطالب &lt;strong&gt;محمد عصام&lt;/strong&gt; لمقرر تكنولوجيا الويب. البيانات تجريبية للعرض فقط.">A student-built project by <strong>Mohamed Esam</strong> for the Web Technology course. Sample data is for demonstration.</p>
+    <button id="toTop" class="btn small-btn" type="button" data-ar="للأعلى ↑">Back to top &uarr;</button>
+  </footer>
+  <script src="js/common.js"></script>
+  <script src="js/about.js"></script>
+</body>
+</html>

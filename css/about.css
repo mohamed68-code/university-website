@@ -1,0 +1,12 @@
+/* about.css */
+.about{display:flex;gap:30px;flex-wrap:wrap}
+.about article{flex:2 1 420px}
+.about aside{flex:1 1 300px}
+.about aside img{border-radius:18px;margin-bottom:14px;animation:bob2 6s ease-in-out infinite}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+iframe{border:0;border-radius:14px;margin:10px 0;box-shadow:var(--shadow)}
+.about ul{padding-inline-start:26px;margin-bottom:14px}
+.about p{margin-bottom:12px}
+abbr{text-decoration:underline dotted;cursor:help}
+#faq{margin-top:20px}
+#facts:not([hidden]){animation:rise .4s ease}

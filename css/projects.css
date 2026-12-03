@@ -1,0 +1,15 @@
+/* projects.css */
+.project img{border-radius:12px;margin-bottom:12px;transition:transform .4s}
+.project:hover img{transform:scale(1.05)}
+.project h3{color:var(--head)}
+.filters{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.filters input,.filters select{padding:11px 16px;border:2px solid var(--border);background:var(--card);color:var(--text);border-radius:25px;font-size:1rem;min-width:220px;transition:.25s}
+.filters input:focus,.filters select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 4px rgba(79,70,229,.2)}
+.grid .card{flex:1 1 240px;max-width:340px}
+.project.hide{display:none}
+.project{animation:rise .5s ease both}
+/* custom bullets */
+ul.fancy{list-style:none;padding-inline-start:10px;margin-bottom:20px}
+ul.fancy>li::before{content:"\2605";color:var(--accent);margin-inline-end:10px}
+ul.fancy ul{list-style:square;margin-inline-start:36px}
+ol{padding-inline-start:28px;margin-bottom:14px}
